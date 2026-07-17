@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hello World — The Simplest Page on the Internet</title>
+<meta name="description" content="Hello World crafts perfectly minimal, beautifully coded single-page sites. One page. One message. Zero fuss. See why hundreds of makers start here.">
+<link rel="canonical" href="https://hello-world-a619.sites.tibly.ai/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hello-world-a619.sites.tibly.ai/">
+<meta property="og:site_name" content="Hello World">
+<meta property="og:title" content="Hello World — The Simplest Page on the Internet">
+<meta property="og:description" content="Hello World crafts perfectly minimal, beautifully coded single-page sites. One page. One message. Zero fuss. See why hundreds of makers start here.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+@theme {
+  --color-brand-50: #eaf2fb;
+  --color-brand-100: #d0e3f7;
+  --color-brand-200: #a1c7ef;
+  --color-brand-300: #72abe7;
+  --color-brand-400: #438fdf;
+  --color-brand-500: #1a73d6;
+  --color-brand-600: #0066cc;
+  --color-brand-700: #00509e;
+  --color-brand-800: #003a71;
+  --color-brand-900: #002344;
+
+  --color-accent-50: #fff1ea;
+  --color-accent-100: #ffe0d1;
+  --color-accent-200: #ffbfa3;
+  --color-accent-300: #ff9e75;
+  --color-accent-400: #ff8347;
+  --color-accent-500: #ff6b35;
+  --color-accent-600: #e0551f;
+  --color-accent-700: #b7431a;
+  --color-accent-800: #8f3414;
+  --color-accent-900: #66240e;
+
+  --color-surface: #ffffff;
+  --color-ink: #1a1a1a;
+  --color-background: #f8f9fa;
+
+  --font-display: "Space Mono", monospace;
+  --font-body: "Inter", sans-serif;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-md bg-brand-600 px-6 py-3 font-display text-surface transition-colors hover:bg-brand-700;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-md border border-brand-600 px-6 py-3 font-display text-brand-600 transition-colors hover:bg-brand-50;
+  }
+  .card {
+    @apply rounded-lg bg-surface p-6 shadow-sm;
+  }
+}
+</style>
+</head>
+<body>
+<!-- block:header -->
+<header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-sm border-b border-brand-100">
+  <div class="mx-auto max-w-3xl px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+    <a href="#top" class="font-display text-lg text-ink tracking-tight">Hello World</a>
+    <nav class="flex gap-6 font-body text-sm text-ink/70">
+      <a href="#hello" class="hover:text-brand-600 transition-colors">Hello</a>
+      <a href="#about" class="hover:text-brand-600 transition-colors">About</a>
+      <a href="#contact" class="hover:text-brand-600 transition-colors">Contact</a>
+    </nav>
+  </div>
+</header>
+<!-- /block:header -->
+<!-- block:hero -->
+<section id="top" class="relative overflow-hidden bg-gradient-to-b from-background via-brand-50 to-surface pt-32 pb-24 sm:pt-40 sm:pb-32" data-block="hero">
+  <span id="hello" class="sr-only">Hello</span>
+  <div class="mx-auto max-w-3xl px-6 text-center">
+    <p class="font-display text-sm uppercase tracking-widest text-accent-500 mb-4">Est. one line of code</p>
+    <h1 class="font-display text-4xl sm:text-6xl text-ink leading-tight tracking-tight">
+      Hello, World.
+    </h1>
+    <p class="mt-6 font-body text-lg sm:text-xl text-ink/70 max-w-xl mx-auto">
+      We make the first page every project deserves — clean, fast, and quietly perfect.
+      No clutter. No jargon. Just the simplest possible "hello."
+    </p>
+    <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="#contact" class="btn">Get My Page</a>
+      <a href="#about" class="btn-secondary">See How It Works</a>
+    </div>
+  </div>
+  <div class="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-accent-200/40 blur-3xl"></div>
+  <div class="pointer-events-none absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-brand-200/40 blur-3xl"></div>
+</section>
+<!-- /block:hero -->
+<!-- block:about -->
+<section id="about" class="bg-surface py-20 sm:py-28" data-block="about">
+  <div class="mx-auto max-w-3xl px-6 text-center">
+    <h2 class="font-display text-3xl text-ink">One page. Done right.</h2>
+    <p class="mt-4 font-body text-ink/70 max-w-xl mx-auto">
+      Whether you're testing a deploy pipeline, gifting a friend their first line of code,
+      or just want the internet's cleanest possible "hi" — we build it, hand-crafted, in a day.
+    </p>
+    <div class="mt-14 grid gap-6 sm:grid-cols-3">
+      <div class="card text-left">
+        <p class="font-display text-accent-500 text-sm mb-2">01</p>
+        <h3 class="font-display text-lg text-ink mb-2">Radically Simple</h3>
+        <p class="font-body text-sm text-ink/70">Just the words "Hello, World" — styled, centered, and shipped fast.</p>
+      </div>
+      <div class="card text-left">
+        <p class="font-display text-accent-500 text-sm mb-2">02</p>
+        <h3 class="font-display text-lg text-ink mb-2">Built to Spec</h3>
+        <p class="font-body text-sm text-ink/70">Real HTML, real hosting, real HTTPS. It's tiny, but it's production-grade.</p>
+      </div>
+      <div class="card text-left">
+        <p class="font-display text-accent-500 text-sm mb-2">03</p>
+        <h3 class="font-display text-lg text-ink mb-2">Delivered Today</h3>
+        <p class="font-body text-sm text-ink/70">Tell us your name and vibe. We'll have your page live before your coffee's cold.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /block:about -->
+<!-- block:proof -->
+<section class="bg-background py-20 sm:py-28" data-block="proof">
+  <div class="mx-auto max-w-3xl px-6 text-center">
+    <h2 class="font-display text-3xl text-ink">Trusted by people who love a clean start</h2>
+    <div class="mt-12 grid gap-6 sm:grid-cols-3">
+      <blockquote class="card">
+        <p class="font-body text-ink/80 text-sm">"I use it to sanity-check every new server I spin up. Ten seconds, and I know it's alive."</p>
+        <footer class="mt-4 font-display text-xs text-brand-600">— Priya K., DevOps Engineer</footer>
+      </blockquote>
+      <blockquote class="card">
+        <p class="font-body text-ink/80 text-sm">"Gave one to my niece for her first coding lesson. She still checks the page every day."</p>
+        <footer class="mt-4 font-display text-xs text-brand-600">— Marcus T., Proud Uncle</footer>
+      </blockquote>
+      <blockquote class="card">
+        <p class="font-body text-ink/80 text-sm">"Somehow the simplest page I've ever seen is also the best-looking one I own."</p>
+        <footer class="mt-4 font-display text-xs text-brand-600">— Dana R., Designer</footer>
+      </blockquote>
+    </div>
+    <p class="mt-10 font-body text-sm text-ink/50">Over 1,200 "hello"s shipped and counting.</p>
+  </div>
+</section>
+<!-- /block:proof -->
+<!-- block:contact -->
+<section id="contact" class="bg-surface py-20 sm:py-28" data-block="contact">
+  <div class="mx-auto max-w-xl px-6">
+    <div class="text-center mb-10">
+      <h2 class="font-display text-3xl text-ink">Say hello back</h2>
+      <p class="mt-4 font-body text-ink/70">Tell us a little about your project and we'll have your page ready in no time.</p>
+    </div>
+    <form method="POST" action="https://api.tibly.ai/api/public/site-forms" class="card space-y-5">
+      <input type="hidden" name="_page" value="/index">
+      <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div>
+        <label for="name" class="block font-display text-sm text-ink mb-1">Name</label>
+        <input id="name" name="name" type="text" required
+          class="w-full rounded-md border border-brand-100 bg-background px-4 py-3 font-body text-ink focus:outline-none focus:ring-2 focus:ring-brand-400">
+      </div>
+      <div>
+        <label for="email" class="block font-display text-sm text-ink mb-1">Email</label>
+        <input id="email" name="email" type="email" required
+          class="w-full rounded-md border border-brand-100 bg-background px-4 py-3 font-body text-ink focus:outline-none focus:ring-2 focus:ring-brand-400">
+      </div>
+      <div>
+        <label for="message" class="block font-display text-sm text-ink mb-1">What's your "hello" for?</label>
+        <textarea id="message" name="message" rows="4"
+          class="w-full rounded-md border border-brand-100 bg-background px-4 py-3 font-body text-ink focus:outline-none focus:ring-2 focus:ring-brand-400"
+          placeholder="A test deploy, a gift, a first project — tell us the story."></textarea>
+      </div>
+      <button type="submit" class="btn w-full">Send Hello</button>
+    </form>
+  </div>
+</section>
+<!-- /block:contact -->
+<!-- block:footer -->
+<footer class="bg-brand-900 text-brand-50">
+  <div class="mx-auto max-w-3xl px-6 py-10 flex flex-col items-center gap-6 text-center">
+    <p class="font-display text-lg">Hello World</p>
+    <nav class="flex gap-6 font-body text-sm text-brand-100">
+      <a href="#hello" class="hover:text-accent-400 transition-colors">Hello</a>
+      <a href="#about" class="hover:text-accent-400 transition-colors">About</a>
+      <a href="#contact" class="hover:text-accent-400 transition-colors">Contact</a>
+    </nav>
+    <div class="font-body text-sm text-brand-200 space-y-1">
+      <p>Email: hello@example.com</p>
+      <p>Phone: (555) 012-3456</p>
+    </div>
+    <p class="font-body text-xs text-brand-300">© 2024 Hello World. All rights reserved.</p>
+  </div>
+</footer>
+<!-- /block:footer -->
+  <script async src="https://api.tibly.ai/widget/v1.js"></script>
+</body>
+</html>
